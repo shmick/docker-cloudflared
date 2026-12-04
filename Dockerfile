@@ -1,6 +1,6 @@
 FROM public.ecr.aws/docker/library/alpine:3.24 AS builder
 
-ARG VERSION="2026.11.2"
+ARG VERSION="2026.12.0"
 
 ARG TARGETARCH
 
