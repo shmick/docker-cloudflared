@@ -1,6 +1,6 @@
 FROM public.ecr.aws/docker/library/alpine:3.24 AS builder
 
-ARG VERSION="eyes"
+ARG VERSION="2026.12.1"
 
 ARG TARGETARCH
 
